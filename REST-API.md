@@ -77,6 +77,11 @@ These routes require the plugin management capability and drive the admin app.
 
 - `GET /admin/settings`
 - `POST /admin/settings`
+- `GET /admin/connect-readiness`
+- `GET /admin/connect/resources`
+- `GET /admin/connect/assistants`
+- `POST /admin/connect/phone-numbers/search`
+- `POST /admin/connect/phone-numbers/claim`
 - `GET /admin/reporting-segments`
 - `POST /admin/reporting-segments`
 - `DELETE /admin/reporting-segments/{id}`

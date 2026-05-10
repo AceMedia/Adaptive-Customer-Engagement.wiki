@@ -38,13 +38,13 @@ Once the plugin is active, I generally work through setup in this order:
    Review retention windows, Do Not Track behaviour, internal-IP handling, and the default admin-user exclusion.
 
 3. **Phone numbers**  
-   Add a default number first, then any source- or page-specific routing rules.
+   Add a default number first, then any source- or page-specific routing rules. This page now also shows the live numbers already claimed in Amazon Connect, and I can load one straight into a local routing-rule draft.
 
 4. **Enrichment**  
    Choose a provider only if I want company enrichment switched on.
 
 5. **Amazon Connect**  
-   Save the identifiers and regional settings I want ready for the later integration phase. The setup screen now also has room for the S3 export bucket and prefix, the flow log group, and a basic pre-flight readiness checklist before I start live Connect testing.
+   Save the identifiers and regional settings I want ready for the later integration phase. The setup screen now also has room for the S3 export bucket and prefix, the flow log group, a basic pre-flight readiness checklist, and the current Amazon Q in Connect assistant state before I start live Connect testing.
 
 6. **AI**  
    Leave this as configuration groundwork for now unless I am extending the future AI phase.
@@ -63,6 +63,8 @@ The frontend script resolves the most appropriate number for the current page an
 ## Sample data
 
 If I want to review the admin UI before I have real traffic, I can seed the local sample dataset from the dashboard. That fills the plugin with recent-looking sessions, companies, calls, top pages, WooCommerce interest, and tracking numbers.
+
+Those demo tracking numbers stay visible in admin, but they are kept out of live frontend number resolution so they do not interfere with real routing.
 
 ## Recommended live rollout
 
@@ -88,3 +90,5 @@ Before I start the first live Connect tests, I want this page to be filled in as
 - default contact flow ID where available
 
 The admin page now includes a readiness checklist so I can see whether the plugin’s Phase 1 and Phase 2 foundations are in good enough shape before I begin the integration work itself.
+
+I can also use the phone-number setup screen to search available Amazon Connect numbers and claim one without leaving WordPress, then finish its local routing rule straight away.

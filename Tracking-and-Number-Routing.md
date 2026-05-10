@@ -73,6 +73,8 @@ I generally treat number setup like this:
 4. keep priorities deliberate so overlap is easier to reason about
 5. store Amazon Connect identifiers early, even if the live integration is not switched on yet
 
+The current build also lets me see the live Amazon Connect numbers already claimed in the connected instance and pull one into a local routing-rule draft from the same admin setup surface.
+
 ## Frontend placeholders
 
 The normal placeholder pattern is:
@@ -87,3 +89,5 @@ That lets the frontend script replace the public number without hard-coding mult
 ## Call tracking position
 
 Call data is already part of the plugin model through the `ace_calls` table and the calls reporting surface. The full Amazon Connect import and matching workflow is still a later phase, but the schema and setup screens are already there so I do not have to retrofit them later.
+
+Sample/demo numbers are also deliberately excluded from live number resolution, so I can keep seeded preview data around for admin work without risking it taking over the public-facing fallback number.

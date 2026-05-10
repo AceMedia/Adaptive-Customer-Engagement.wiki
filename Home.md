@@ -8,8 +8,11 @@ I want this to stay useful, privacy-conscious, and genuinely operational. The po
 
 - tracks first-party sessions and engagement events
 - routes phone numbers by source and page context
+- shows live Amazon Connect numbers inside the number-setup workflow
+- lets me search and claim available Amazon Connect numbers from wp-admin
 - logs calls into a dedicated reporting surface
 - stores company enrichment data from supported IP providers
+- shows Amazon Q in Connect assistant visibility in the Amazon Connect setup area
 - surfaces sessions, companies, calls, numbers, and WooCommerce interest in wp-admin
 - supports saved reporting segments and CSV exports
 - includes sample-data tooling so I can review the UI with realistic recent activity
@@ -19,9 +22,9 @@ I want this to stay useful, privacy-conscious, and genuinely operational. The po
 
 The groundwork is in place, but these are still later phases:
 
-- live Amazon Connect sync and matching
+- Amazon Connect call import and matching
 - outbound callbacks through Amazon Connect
-- AI chat and voice tooling
+- AI chat, voice tooling, and assistant creation
 - CRM export workflows
 - deeper ecommerce attribution beyond current interest reporting
 

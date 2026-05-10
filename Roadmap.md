@@ -27,12 +27,13 @@ This is where I want to keep improving:
 
 This will cover:
 
-- sync and import flows
+- call import and matching flows
 - call matching
-- number and contact-flow alignment
+- deeper number and contact-flow alignment
+- assistant creation and management work where it proves useful
 - later outbound callback support
 
-The setup screens already prepare for this, but the live integration itself is not in the current release.
+The setup screens already prepare for this, and the current build now includes readiness checks, live claimed-number visibility, available-number search, and in-plugin number claiming. The larger call-import and matching layer is still the next step.
 
 ## Phase 4: AI-assisted engagement
 
