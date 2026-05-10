@@ -44,7 +44,7 @@ Once the plugin is active, I generally work through setup in this order:
    Choose a provider only if I want company enrichment switched on.
 
 5. **Amazon Connect**  
-   Save the identifiers and regional settings I want ready for the later integration phase.
+   Save the identifiers and regional settings I want ready for the later integration phase. The setup screen now also has room for the S3 export bucket and prefix, the flow log group, and a basic pre-flight readiness checklist before I start live Connect testing.
 
 6. **AI**  
    Leave this as configuration groundwork for now unless I am extending the future AI phase.
@@ -74,3 +74,17 @@ When I am rolling this out on a real site, I usually treat it like this:
 4. check that the frontend number replacement behaves as expected
 5. confirm events are reaching the dashboard
 6. only then switch on any enrichment provider
+
+## Amazon Connect pre-flight
+
+Before I start the first live Connect tests, I want this page to be filled in as far as possible:
+
+- AWS region
+- Amazon Connect instance ID
+- S3 export bucket
+- S3 export prefix
+- flow log group
+- credentials mode
+- default contact flow ID where available
+
+The admin page now includes a readiness checklist so I can see whether the plugin’s Phase 1 and Phase 2 foundations are in good enough shape before I begin the integration work itself.
