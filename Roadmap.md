@@ -30,26 +30,31 @@ This will cover:
 - call import and matching flows
 - call matching
 - deeper number and contact-flow alignment
-- managed Lex bot creation, aliasing, tagging, and reconnect workflow where it proves useful
-- the hosted website chat path through Amazon Connect and Lex
 - later outbound callback support
 
-The setup screens already prepare for this, and the current build now includes readiness checks, live claimed-number visibility, available-number search, in-plugin number claiming, generated flow templates, live site-context bot endpoints, and a guided Lex bot creation flow.
+The setup screens already prepare for this, and the current build now includes readiness checks, live claimed-number visibility, available-number search, in-plugin number claiming, and the operational settings needed for later call-import and routing work.
 
-The larger call-import and matching layer is still a key next step, and the hosted chatbot path is still being refined. I do not want to present the current Connect/Lex chat wiring as settled until the live widget handoff is behaving reliably end to end.
+The larger call-import and matching layer is still a key next step. I do not want to blur that with the separate website-assistant work now that the frontend chat direction has moved back into WordPress itself.
 
 ## Phase 4: AI-assisted engagement
 
-This is intentionally later.
+This is now partly in motion rather than purely future work.
 
-I want the plugin to earn the data and operational structure first, then layer on:
+What is already in place:
 
-- AI assistant tooling
-- safe frontend help surfaces
-- handoff rules
+- a WordPress-managed OpenAI assistant for company, product, and service questions
+- live site-context grounding from published WordPress and WooCommerce content
+- stored frontend chat conversations and reporting
+- richer frontend source presentation with inline links, thumbnails, and collapsed extra matches
+
+What I still want to keep improving:
+
+- safer assistant tooling and boundaries
+- stronger answer shaping and citations
+- better control over handoff and escalation behaviour
 - eventually voice-oriented experience where appropriate
 
-The current live site-context runtime and managed Lex bot work are groundwork for that phase, not proof that the final chatbot behaviour has been decided yet.
+The assistant is live enough to be useful now, but I still treat the presentation, safety model, and lead-capture behaviour as active refinement work.
 
 ## Ongoing principle
 

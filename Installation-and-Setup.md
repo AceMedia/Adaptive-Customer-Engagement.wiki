@@ -47,7 +47,21 @@ Once the plugin is active, I generally work through setup in this order:
    Save the identifiers and regional settings I want ready for the later integration phase. The setup screen now also has room for the S3 export bucket and prefix, the flow log group, a basic pre-flight readiness checklist, and the current Amazon Q in Connect assistant state before I start live Connect testing.
 
 6. **AI**  
-   Leave this as configuration groundwork for now unless I am extending the future AI phase.
+   Connect the OpenAI key, check the token, choose the model I want to use, then set the chatbot name, opening message, placeholder text, and frontend visibility rules for the company-and-products assistant.
+
+## AI setup notes
+
+When I am turning the frontend assistant on, I normally work through this order:
+
+1. enable AI features
+2. add the OpenAI API key
+3. run the token check so the model list loads
+4. choose the model
+5. set the chatbot name and opening message
+6. decide whether the assistant should stay admin-only or go public
+7. keep live site context enabled so product and company answers stay grounded
+
+The frontend assistant is now aimed at **company, product, and service questions**. It is not meant to present itself as a generic website-help widget.
 
 ## Frontend number placeholders
 

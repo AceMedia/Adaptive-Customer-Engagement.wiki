@@ -59,6 +59,19 @@ It includes:
 - linked drilldowns into sessions, companies, and numbers
 - a single call detail view for focused review
 
+## Chats
+
+The chats screen is the reporting surface for stored frontend assistant conversations.
+
+It gives me:
+
+- a list of captured frontend chat conversations
+- transcript drilldowns
+- links back to related sessions and matched companies where available
+- filtered export for follow-up or review
+
+This is useful now that the assistant is grounded in company and product context, because I can see what people are actually asking before I decide what to tune next.
+
 ## Phone numbers
 
 The phone numbers screen now behaves like a setup page rather than a raw report.
@@ -97,3 +110,5 @@ The dashboard can then expose shortcuts back into those saved views, which makes
 ## Navigation and detail behaviour
 
 The admin app now leans on route-based takeover views for single records. That keeps the right-hand column focused on the actual selected session, company, call, or number, instead of trying to squeeze a detail view beside a still-busy report.
+
+The same principle now carries into the frontend assistant too: the first matched source is shown more prominently, and any additional source options stay collapsed until expanded.

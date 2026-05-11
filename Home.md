@@ -12,11 +12,11 @@ I want this to stay useful, privacy-conscious, and genuinely operational. The po
 - lets me search and claim available Amazon Connect numbers from wp-admin
 - logs calls into a dedicated reporting surface
 - stores company enrichment data from supported IP providers
-- shows Amazon Q in Connect assistant visibility in the Amazon Connect setup area
-- exposes live site-context bot endpoints so current pages, posts, and WooCommerce products can be searched and answered from WordPress itself
+- runs a WordPress-managed OpenAI assistant for company, service, and product questions
+- exposes live site-context endpoints so current pages, posts, and WooCommerce products can be searched and answered from WordPress itself
 - supports configuration-only settings export and import for moving setup between environments
-- creates and reconnects Amazon Lex V2 bots from the admin, with the guided creator now moved into a dedicated modal
 - surfaces sessions, companies, calls, numbers, and WooCommerce interest in wp-admin
+- stores frontend assistant chats and shows them in reporting
 - supports saved reporting segments and CSV exports
 - includes sample-data tooling so I can review the UI with realistic recent activity
 - keeps privacy controls front and centre rather than bolting them on afterwards
@@ -34,22 +34,18 @@ The groundwork is in place, but these are still later phases:
 
 ## Current chatbot position
 
-I am actively building the Amazon Connect and Lex chatbot path, but I do **not** currently treat that side as finished or fixed in stone.
+The current website assistant is now the **WordPress-managed OpenAI path**, not the older Connect/Lex website-chat direction.
 
-What is in place already:
+The shape I am using at the moment is:
 
-- live WordPress bot-runtime endpoints for answer, search, and document lookup
-- plugin-side Amazon Lex bot creation and reconnect tooling
-- generated Connect chat-flow support for the connected bot
-- hosted-widget startup through a plugin-controlled chat start route
+- questions are framed around the company, products, and services rather than generic website help
+- replies are grounded in live WordPress and WooCommerce content
+- product questions can rank results from structured catalogue signals such as capacities
+- assistant replies can link relevant titles inline and show a lead result card with thumbnail and short summary
+- extra source matches stay tucked behind a simple “show other options” toggle
+- frontend conversations are stored and reportable in wp-admin
 
-What is still moving:
-
-- the exact Connect-to-Lex handoff shape for the hosted chat widget
-- the best way to initialise Lex for chat rather than voice-style prompting
-- how much of the managed bot and flow setup should stay automated versus exposed in the UI
-
-Until that part settles down, I treat the chatbot surface as an active implementation area rather than a finished product feature.
+I still treat this area as active product work rather than something completely settled, but the plugin-managed assistant is now the live direction.
 
 ## Recommended starting points
 
