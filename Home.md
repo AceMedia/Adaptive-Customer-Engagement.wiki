@@ -13,6 +13,9 @@ I want this to stay useful, privacy-conscious, and genuinely operational. The po
 - logs calls into a dedicated reporting surface
 - stores company enrichment data from supported IP providers
 - shows Amazon Q in Connect assistant visibility in the Amazon Connect setup area
+- exposes live site-context bot endpoints so current pages, posts, and WooCommerce products can be searched and answered from WordPress itself
+- supports configuration-only settings export and import for moving setup between environments
+- creates and reconnects Amazon Lex V2 bots from the admin, with the guided creator now moved into a dedicated modal
 - surfaces sessions, companies, calls, numbers, and WooCommerce interest in wp-admin
 - supports saved reporting segments and CSV exports
 - includes sample-data tooling so I can review the UI with realistic recent activity
@@ -24,9 +27,29 @@ The groundwork is in place, but these are still later phases:
 
 - Amazon Connect call import and matching
 - outbound callbacks through Amazon Connect
-- AI chat, voice tooling, and assistant creation
+- a finished hosted website chat path through Amazon Connect and Lex
+- AI chat and voice behaviour that I would consider settled enough to treat as final
 - CRM export workflows
 - deeper ecommerce attribution beyond current interest reporting
+
+## Current chatbot position
+
+I am actively building the Amazon Connect and Lex chatbot path, but I do **not** currently treat that side as finished or fixed in stone.
+
+What is in place already:
+
+- live WordPress bot-runtime endpoints for answer, search, and document lookup
+- plugin-side Amazon Lex bot creation and reconnect tooling
+- generated Connect chat-flow support for the connected bot
+- hosted-widget startup through a plugin-controlled chat start route
+
+What is still moving:
+
+- the exact Connect-to-Lex handoff shape for the hosted chat widget
+- the best way to initialise Lex for chat rather than voice-style prompting
+- how much of the managed bot and flow setup should stay automated versus exposed in the UI
+
+Until that part settles down, I treat the chatbot surface as an active implementation area rather than a finished product feature.
 
 ## Recommended starting points
 

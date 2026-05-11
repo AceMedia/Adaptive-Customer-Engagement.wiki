@@ -30,10 +30,13 @@ This will cover:
 - call import and matching flows
 - call matching
 - deeper number and contact-flow alignment
-- assistant creation and management work where it proves useful
+- managed Lex bot creation, aliasing, tagging, and reconnect workflow where it proves useful
+- the hosted website chat path through Amazon Connect and Lex
 - later outbound callback support
 
-The setup screens already prepare for this, and the current build now includes readiness checks, live claimed-number visibility, available-number search, and in-plugin number claiming. The larger call-import and matching layer is still the next step.
+The setup screens already prepare for this, and the current build now includes readiness checks, live claimed-number visibility, available-number search, in-plugin number claiming, generated flow templates, live site-context bot endpoints, and a guided Lex bot creation flow.
+
+The larger call-import and matching layer is still a key next step, and the hosted chatbot path is still being refined. I do not want to present the current Connect/Lex chat wiring as settled until the live widget handoff is behaving reliably end to end.
 
 ## Phase 4: AI-assisted engagement
 
@@ -45,6 +48,8 @@ I want the plugin to earn the data and operational structure first, then layer o
 - safe frontend help surfaces
 - handoff rules
 - eventually voice-oriented experience where appropriate
+
+The current live site-context runtime and managed Lex bot work are groundwork for that phase, not proof that the final chatbot behaviour has been decided yet.
 
 ## Ongoing principle
 
