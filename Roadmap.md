@@ -27,12 +27,12 @@ This is where I want to keep improving:
 
 This will cover:
 
-- call import and matching flows
-- call matching
+- broader call import and matching flows
+- stronger call matching
 - deeper number and contact-flow alignment
 - later outbound callback support
 
-The setup screens already prepare for this, and the current build now includes readiness checks, live claimed-number visibility, available-number search, in-plugin number claiming, and the operational settings needed for later call-import and routing work.
+The setup screens already prepare for this, and the current build now includes readiness checks, live claimed-number visibility, available-number search, in-plugin number claiming, live flow tools, and an operational call-import path plus import-status view.
 
 The larger call-import and matching layer is still a key next step. I do not want to blur that with the separate website-assistant work now that the frontend chat direction has moved back into WordPress itself.
 
@@ -46,6 +46,9 @@ What is already in place:
 - live site-context grounding from published WordPress and WooCommerce content
 - stored frontend chat conversations and reporting
 - richer frontend source presentation with inline links, thumbnails, and collapsed extra matches
+- live operator handover, typing state, and admin reply suggestions
+- passive lead capture and lightweight repeat-visitor company/contact memory
+- WooCommerce shipping-aware answers using live zones, basket context, quantity hints, and postcode follow-ups where the site setup supports it
 
 What I still want to keep improving:
 

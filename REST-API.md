@@ -50,6 +50,17 @@ The response can include:
 - `e164_number`
 - `label`
 
+### Frontend assistant routes
+
+- `POST /ai/chat/respond`
+- `GET /ai/chat/conversation`
+- `POST /ai/chat/typing`
+- `POST /ai/chat/end`
+- `GET /ai/chat/availability`
+- `POST /ai/chat/contact`
+
+These power the WordPress-managed website assistant, including message responses, persistent conversation recovery, typing state, live handover availability, and offline follow-up capture.
+
 ### Bot runtime routes
 
 These routes are intended for bot middleware such as Lambda or another controlled runtime, not for open public use.
@@ -76,6 +87,8 @@ These routes require the plugin management capability and drive the admin app.
 - `GET /admin/commerce`
 - `GET /admin/calls`
 - `GET /admin/calls/{id}`
+- `GET /admin/chats`
+- `GET /admin/chats/{id}`
 - `GET /admin/numbers`
 - `GET /admin/numbers/{id}`
 
@@ -84,6 +97,17 @@ These routes require the plugin management capability and drive the admin app.
 - `POST /admin/numbers`
 - `PATCH /admin/numbers/{id}`
 - `DELETE /admin/numbers/{id}`
+- `POST /admin/numbers/{id}/connect-sync`
+
+### Chats workflow
+
+- `POST /admin/chats/{id}/status`
+- `POST /admin/chats/{id}/reply`
+- `POST /admin/chats/{id}/workflow`
+- `POST /admin/chats/{id}/typing`
+- `GET /admin/chats/{id}/suggestions`
+- `POST /admin/chats/availability`
+- `GET /admin/chats/alerts`
 
 ### Settings and helpers
 
@@ -91,13 +115,18 @@ These routes require the plugin management capability and drive the admin app.
 - `POST /admin/settings`
 - `GET /admin/settings/export`
 - `POST /admin/settings/import`
+- `POST /admin/openai/models`
 - `GET /admin/connect-readiness`
 - `GET /admin/connect/resources`
-- `GET /admin/connect/assistants`
-- `GET /admin/connect/lex-bots`
-- `POST /admin/connect/lex-bots`
+- `GET /admin/connect/contact-flows`
+- `POST /admin/connect/contact-flows`
+- `GET /admin/connect/queue-flows`
+- `GET /admin/connect/queues`
 - `POST /admin/connect/phone-numbers/search`
 - `POST /admin/connect/phone-numbers/claim`
+- `POST /admin/connect/phone-numbers/sync`
+- `GET /admin/connect/calls/import-status`
+- `POST /admin/connect/calls/import`
 - `GET /admin/reporting-segments`
 - `POST /admin/reporting-segments`
 - `DELETE /admin/reporting-segments/{id}`
@@ -117,4 +146,4 @@ If I am extending the plugin, I want REST additions to follow the same basic pat
 4. predictable naming under the same namespace
 5. no speculative endpoints that are not yet wired into a real feature
 
-The chatbot-related routes are still part of an active implementation area, so I do not yet treat their exact runtime contract as frozen.
+The chatbot-related and Connect-operational routes are still part of an active implementation area, so I do not yet treat their exact runtime contract as frozen.

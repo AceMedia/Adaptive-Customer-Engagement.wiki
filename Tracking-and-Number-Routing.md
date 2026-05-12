@@ -17,6 +17,8 @@ The public tracking endpoint accepts these event types:
 
 In practice, the current build is centred on pageviews, click-to-call events, downloads, and optional native form submissions.
 
+The website assistant also feeds into that signal layer now through stored chat conversations, follow-up capture, and commercial workflow state, even though the richer transcript itself sits in dedicated chat tables rather than the core event table.
+
 ## Session model
 
 The plugin keeps a first-party session UUID and visitor UUID so I can follow journeys over time without leaning on third-party analytics platforms.
@@ -88,6 +90,6 @@ That lets the frontend script replace the public number without hard-coding mult
 
 ## Call tracking position
 
-Call data is already part of the plugin model through the `ace_calls` table and the calls reporting surface. The full Amazon Connect import and matching workflow is still a later phase, but the schema and setup screens are already there so I do not have to retrofit them later.
+Call data is already part of the plugin model through the `ace_calls` table and the calls reporting surface. The current build also includes an operational Amazon Connect call-import path and import-status view, while the broader matching and callback workflows are still part of the next integration phase.
 
 Sample/demo numbers are also deliberately excluded from live number resolution, so I can keep seeded preview data around for admin work without risking it taking over the public-facing fallback number.

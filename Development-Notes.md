@@ -29,6 +29,16 @@ php -l path/to/file.php
 
 When I touch the admin or frontend JavaScript, I want the assets rebuilt so the working copy stays in step with the source.
 
+## Multisite and plugin-interaction notes
+
+The current build now has a few extra guardrails that matter when this plugin sits beside other AceMedia plugins:
+
+- plugin-owned bootstrap constants are plugin-specific rather than short generic ACE names
+- plugin-owned admin page slugs are plugin-specific as well
+- internal plugin asset, admin, and REST bootstrap URLs are normalised so mapped multisite subsites do not accidentally inherit the primary domain
+
+If I change any of that behaviour, I want the wiki and setup notes updated as part of the same work because those details directly affect live deployment and debugging.
+
 ## Documentation expectations
 
 I want the documentation to stay aligned across:

@@ -83,6 +83,43 @@ Stores cached enrichment responses:
 - confidence
 - expiry
 
+### `ace_chat_conversations`
+
+Stores the commercial and workflow shell for frontend assistant chats:
+
+- conversation UUID, session UUID, and visitor UUID
+- linked company ID
+- provider and model
+- message counts by role
+- chat status and handover state
+- commercial workflow status, outcome, priority, owner, and notes
+- follow-up and contact fields
+- company/contact prompt timestamps
+- start, last-message, and end timestamps
+
+### `ace_chat_messages`
+
+Stores the transcript itself:
+
+- linked conversation, session, and company IDs
+- message role
+- message text
+- source payloads
+- model
+- optional operator user ID
+- stored author name and avatar URL
+- created timestamp
+
+### `ace_ip_company_memory`
+
+Stores lightweight local memory for repeat visitors from the same network:
+
+- hashed IP
+- linked or inferred company
+- remembered contact name, email, phone, and role
+- evidence/source metadata
+- first and last seen timestamps
+
 ## WordPress options
 
 Alongside the custom tables, the plugin stores settings and saved reporting data in options, including:
@@ -102,6 +139,8 @@ The schema is meant to support:
 - reporting drilldowns
 - future call matching
 - enrichment reuse
+- chat reporting, handover, and workflow state
+- lightweight lead-memory reuse for repeat visitors
 - saved reporting workflows
 
 It is not meant to become a generic event lake with no clear reporting purpose.

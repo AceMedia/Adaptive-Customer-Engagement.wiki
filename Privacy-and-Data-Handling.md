@@ -40,6 +40,16 @@ The native form tracking support is meant for signal collection, not content cap
 
 That means I can record that a form submission happened without storing the full field values in the plugin tables.
 
+## Chat lead capture
+
+The assistant can now store lightweight commercial follow-up details from chat, but I still want that to stay proportionate.
+
+In practice that means:
+
+- names, email addresses, phone numbers, company names, and roles are only stored when the visitor shares them directly or the chat flow can infer them from what they voluntarily typed
+- the assistant is meant to ask for missing follow-up details gently, not pester repeatedly
+- lightweight local IP-based memory is used to make repeat conversations less repetitive, not to build hidden cross-site profiles
+
 ## Calls and phone data
 
 Phone-related data is handled with retention and hashing in mind, just as IP data is. The schema keeps room for raw values where operationally necessary, but it also includes explicit expiry fields so that sensitive raw data is not treated as permanent by default.

@@ -55,6 +55,7 @@ It includes:
 - call summaries and charts
 - top call-driving pages
 - matched and unmatched call filtering
+- imported Amazon Connect call filtering and source visibility
 - CSV export of the filtered view
 - linked drilldowns into sessions, companies, and numbers
 - a single call detail view for focused review
@@ -67,10 +68,15 @@ It gives me:
 
 - a list of captured frontend chat conversations
 - transcript drilldowns
+- queue-style filters for status, owner, priority, provider, model, and commercial workflow state
+- linked workflow fields such as outcome, follow-up date, notes, and owner assignment
+- live handover controls so I can let the AI continue, take the chat over manually, or end it
+- operator reply suggestions from the assistant when I want help phrasing a human answer
+- live typing visibility and fresher relative timestamps while I am reviewing a single chat
 - links back to related sessions and matched companies where available
 - filtered export for follow-up or review
 
-This is useful now that the assistant is grounded in company and product context, because I can see what people are actually asking before I decide what to tune next.
+This is useful now that the assistant is grounded in company, product, and shipping context, because I can see what people are actually asking before I decide what to tune next.
 
 ## Phone numbers
 
@@ -104,11 +110,19 @@ Saved segments let me preserve useful filter combinations across:
 - companies
 - calls
 - WooCommerce reporting
+- chats are still a working queue with richer workflow controls rather than a saved-segment-first reporting surface
 
 The dashboard can then expose shortcuts back into those saved views, which makes repeat analysis much quicker.
 
 ## Navigation and detail behaviour
 
-The admin app now leans on route-based takeover views for single records. That keeps the right-hand column focused on the actual selected session, company, call, or number, instead of trying to squeeze a detail view beside a still-busy report.
+The admin app now leans on route-based takeover views for single records. That keeps the main content focused on the selected session, company, call, number, or chat while the right-hand column carries supporting context and workflow controls.
 
-The same principle now carries into the frontend assistant too: the first matched source is shown more prominently, and any additional source options stay collapsed until expanded.
+Single-record views are now much more consistent:
+
+- back navigation sits in a clearer top-left position
+- the main body carries the transcript or record detail
+- the right-hand sidebar carries workflow, related data, and summary context
+- section-title treatment is trimmed back on single-record screens so the content itself stays central
+
+The same principle carries into the frontend assistant too: the first matched source is shown more prominently, and any additional source options stay collapsed until expanded.
