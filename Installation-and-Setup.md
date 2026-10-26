@@ -72,6 +72,8 @@ When I am turning the frontend assistant on, I normally work through this order:
 
 For a private guest trial on the network's main homepage, I keep **Restrict frontend AI chat to logged-in admins** on and enable **Allow a guest preview on the main homepage at `/?beta`**. That toggle defaults to off. Admins can use the assistant normally; a guest who explicitly visits `/?beta` gets a short-lived signed grant for that page's chat requests. Other guest pages and bare REST requests remain closed. The beta response is not cached or indexed. The beta bundle can run before analytics consent because it disables engagement tracking, persistent visitor IDs and saved browser chat state for that preview. I also turn off the separate public agent/MCP surface for this trial so switching beta off later cannot expose it again. I do not turn the assistant on for other sites by changing the main site's settings.
 
+For a ChatGPT subscription connection, the server's isolated Codex bridge must be installed and signed in at the selected site or network scope. I check `login-status` under the same service account and scope that WordPress uses. A connected status confirms sign-in, while individual model requests can still fail or time out. The bridge sends prompts over stdin and reports short error categories without exposing raw provider diagnostics or visitor text. I check the bridge version and a single bounded request before asking for another sign-in. The repository's `docs/SHARED-AI-CONNECTION.md` has the install and troubleshooting commands.
+
 The assistant now also supports:
 
 - live chat handover to admins
