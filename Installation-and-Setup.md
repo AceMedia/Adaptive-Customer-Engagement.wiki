@@ -57,19 +57,20 @@ Once the plugin is active, I generally work through setup in this order:
    Save the identifiers and regional settings I want ready for the later integration phase. The setup screen now also has room for the S3 export bucket and prefix, the flow log group, a basic pre-flight readiness checklist, claimed-number tools, flow tools, and the current operational call-import status before I start deeper live Connect testing.
 
 6. **AI**  
-   Connect the OpenAI key, check the token, choose the model I want to use, then set the chatbot name, opening message, placeholder text, source-display behaviour, live-site context rules, and frontend visibility rules for the company-and-products assistant.
+   Set up a site or network AI connection, then set the chatbot name, opening message, placeholder text, source-display behaviour, live-site context rules, and frontend visibility rules for the company-and-products assistant. A direct OpenAI or Claude connection can still be checked from this screen.
 
 ## AI setup notes
 
 When I am turning the frontend assistant on, I normally work through this order:
 
 1. enable AI features
-2. add the OpenAI API key
-3. run the token check so the model list loads
-4. choose the model
-5. set the chatbot name and opening message
-6. decide whether the assistant should stay admin-only or go public
-7. keep live site context enabled so product and company answers stay grounded
+2. check that the chosen site or network AI connection is ready
+3. for a direct OpenAI or Claude connection, check its key and choose a model
+4. set the chatbot name and opening message
+5. decide whether the assistant should stay admin-only or go public
+6. keep live site context enabled so product and company answers stay grounded
+
+For a private guest trial on the network's main homepage, I keep **Restrict frontend AI chat to logged-in admins** on and enable **Allow a guest preview on the main homepage at `/?beta`**. That toggle defaults to off. Admins can use the assistant normally; a guest who explicitly visits `/?beta` gets a short-lived signed grant for that page's chat requests. Other guest pages and bare REST requests remain closed. The beta response is not cached or indexed. The beta bundle can run before analytics consent because it disables engagement tracking, persistent visitor IDs and saved browser chat state for that preview. I also turn off the separate public agent/MCP surface for this trial so switching beta off later cannot expose it again. I do not turn the assistant on for other sites by changing the main site's settings.
 
 The assistant now also supports:
 

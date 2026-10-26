@@ -61,6 +61,8 @@ The response can include:
 
 These power the WordPress-managed website assistant, including message responses, persistent conversation recovery, typing state, live handover availability, and offline follow-up capture.
 
+When frontend chat is admin-only, these assistant routes require an authorised admin session. An opted-in guest trial on the main homepage instead sends the signed `X-ACE-Chat-Beta` header supplied by `/?beta`; the header expires after an hour and is tied to that site's origin. Visiting another page or calling the REST route without the grant does not open the assistant. The separately configured public agent/MCP surface is suppressed for guests while the beta trial is enabled.
+
 ### Bot runtime routes
 
 These routes are intended for bot middleware such as Lambda or another controlled runtime, not for open public use.
