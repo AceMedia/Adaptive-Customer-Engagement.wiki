@@ -55,3 +55,9 @@ If behaviour, setup, reporting surfaces, or roadmap position changes, the docs s
 Documentation should stay in British English and read as though I wrote it.
 
 GitHub issue comments and issue bodies can include the repository’s AI summary convention, but the wiki should read like normal project documentation and should not carry those summaries.
+
+## PHP 8.6 Lambda packaging
+
+I use `ZipArchive::openString()` and `closeString()` when both methods exist and the template plus encoded snapshot total up to one mebibyte. This avoids temporary archive files for small packages. Larger inputs and older PHP keep the disk path. The archive entries and base64 return contract stay the same, and invalid JSON fails before allocating a temporary archive.
+
+I verify this with `php tests/php86-memory-zip-test.php`. The offline matrix covers PHP 7.4, 8.1, 8.5 and 8.6, including archive contents, Unicode, size fallback, cleanup and unavailable temporary storage. These checks do not contact AWS or deploy anything.
